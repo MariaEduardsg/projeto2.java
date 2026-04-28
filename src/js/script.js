@@ -25,8 +25,16 @@ console.log(texto2)
 const texto3 = texto2.join(' ');
 console.log(texto3)
 
-// metodo tofixad
+// metodo tofixed
 const precoProduro= 199.99;
 const desconto = 0.15//15%
 const precofinal =precoProduro*(1-desconto);
-console. log(precofinal)
+console. log(precofinal);
+//-templat strings-concatenação 
+console.log(`R$ ${precofinal.toFixed(2)}`);
+
+//dom (document object model)
+const titulo=document.getElementById('titulo') 
+
+titulo.innerText= 'O dom mudou o texto';
+titulo.style.color='blue';
